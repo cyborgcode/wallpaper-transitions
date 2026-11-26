@@ -1,0 +1,8 @@
+{
+  "uuid": "wallpaper-transitions@rayen.local",
+  "name": "Wallpaper Transitions",
+  "description": "Changes the wallpaper from a folder every few minutes, with swww's grow, outer, wipe and wave transitions instead of GNOME's fade.",
+  "shell-version": ["50"],
+  "version": 1,
+  "url": "https://github.com/cyborgcode/wallpaper-transitions"
+}
